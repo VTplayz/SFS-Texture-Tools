@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Documentation for VTplayz Texture Tools.">
+  <title>Documentation | VTplayz Texture Tools</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="docs-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="page-shell docs-shell">
+    <header class="landing-header docs-header" aria-labelledby="docs-title">
+      <a class="back-link docs-back-link" href="index.html">Back to Home</a>
+      <div class="brand-mark" aria-hidden="true">
+        <img class="brand-mark__image" src="assets/VTplayz.jpg" alt="" aria-hidden="true">
+      </div>
+      <div class="landing-header__text">
+        <p class="eyebrow">VTplayz texture tools</p>
+        <h1 id="docs-title">Documentation</h1>
+        <p class="subtitle">Learn how to create and build Spaceflight Simulator texture packs.</p>
+      </div>
+    </header>
+
+    <main id="main-content" class="docs-main">
+      <section class="docs-grid" aria-label="Documentation sections">
+        <details class="docs-card">
+          <summary>Quick Start</summary>
+          <div class="docs-card__body">
+            <ol class="docs-list">
+              <li>Open Texture Package Creator.</li>
+              <li>Upload one or more images.</li>
+              <li>Rename textures if desired.</li>
+              <li>Edit the generated TXT file only if you know what you are doing.</li>
+              <li>Download texture packages or continue directly to the merger.</li>
+              <li>Open Texture Pack Merger.</li>
+              <li>Import texture packages(if you want to add additional texture or if you didnt continue from the Texture Package Creator).</li>
+              <li>Enter pack information.</li>
+              <li>Export the final texture pack ZIP.</li>
+              <li>Install the pack into Spaceflight Simulator.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="docs-card">
+          <summary>Texture Package Creator</summary>
+          <div class="docs-card__body">
+            <ul class="docs-list docs-list--bullets">
+              <li>Upload images to create one texture package per image.</li>
+              <li>Preview each uploaded image before exporting.</li>
+              <li>Rename textures to keep your package names organized.</li>
+              <li>Use High quality mode to keep the original image size.</li>
+              <li>Use the Custom TXT editor if you need to adjust the generated JSON.</li>
+              <li>Delete, duplicate, and reorder rows from the image list.</li>
+              <li>Use Download to export the current packages.</li>
+              <li>Use Continue to make texture pack to send packages to the merger.</li>
+            </ul>
+            <p>All processing happens locally in your browser.</p>
+          </div>
+        </details>
+
+        <details class="docs-card">
+          <summary>Texture Pack Merger</summary>
+          <div class="docs-card__body">
+            <ul class="docs-list docs-list--bullets">
+              <li>Import generated texture packages from the creator or by uploading ZIP files.</li>
+              <li>Automatic conflict handling keeps filenames unique.</li>
+              <li>Automatic texture renaming updates later duplicates when needed.</li>
+              <li>Reorder packages before export to control the final pack order.</li>
+              <li>Export final packs with pack metadata fields for display name, version, description, and author.</li>
+            </ul>
+            <div class="docs-structure">
+              <p class="docs-structure__title">Generated folder structure</p>
+              <pre>Pack.zip
+├─ pack_info.txt
+├─ Color Textures/
+├─ Shadow Textures/
+├─ Shape Textures/
+└─ Textures/</pre>
+            </div>
+          </div>
+        </details>
+
+        <details class="docs-card">
+          <summary>Frequently Asked Questions</summary>
+          <div class="docs-card__body">
+            <div class="faq-list">
+              <div class="faq-item">
+                <h3>Does this upload my images?</h3>
+                <p>No. All image processing happens entirely inside your browser.</p>
+              </div>
+              <div class="faq-item">
+                <h3>What version does this tool work on?</h3>
+                <p>This tool is tested for Spaceflight Simulator 1.6, I currently have no plans to update the tool if sfs updates the texture pack architecture</p>
+              </div>
+              <div class="faq-item">
+                <h3>Can I edit the generated TXT files?</h3>
+                <p>Yes, using the Custom button in the creator.</p>
+              </div>
+              <div class="faq-item">
+                <h3>What happens if two textures use the same name?</h3>
+                <p>The merger automatically renames later duplicates.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Can I merge texture packages from other people?</h3>
+                <p>Yes, as long as they follow the expected package format.</p>
+              </div>
+              <div class="faq-item">
+                <h3>Does this work for anything other than Color Textures?</h3>
+                <p>No, this tool is created for players who don't know much about the texture pack architecture, if you do, this tool isn't powerful enough for you.</p>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="docs-card">
+          <summary>Video Tutorials</summary>
+          <div class="docs-card__body">
+            <p>If community members create video tutorials showing how to use VTplayz Texture Tools, they are welcome to share them.</p>
+            <p>If you have created a tutorial and uploaded it to YouTube, you may send the video link to <a href="mailto:vtplayz@vtserverz.com">vtplayz@vtserverz.com</a>.</p>
+            <p>Submitted tutorials may be featured in this documentation in the future.</p>
+            <p>This does not guarantee that every submitted video will be listed.</p>
+          </div>
+        </details>
+
+        <details class="docs-card">
+          <summary>Disclaimer</summary>
+          <div class="docs-card__body">
+            <p>VTplayz Texture Tools is an independent utility created to simplify the creation of Spaceflight Simulator texture packs.</p>
+            <p>Users are responsible for ensuring that any images, logos, artwork, or other content included in their texture packs are used legally and with appropriate permission.</p>
+            <p>The creator of this tool is not responsible for content produced by users.</p>
+            <p>
+              This project is open source, you can view the
+              <a href="https://github.com/VTplayz/SFS-Texture-Tools" target="_blank" rel="noopener noreferrer">
+                source code on GitHub
+              </a>.
+            </p>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>All processing happens locally in your browser.</p>
+      <p>&copy; VTserverz. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert uploaded images into individual texture packages locally in your browser.">
+  <title>Texture Package Creator</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <div class="page-shell">
+    <header class="site-header" aria-labelledby="site-title">
+      <div class="brand-mark" aria-hidden="true">
+        <img class="brand-mark__image" src="assets/VTplayz.jpg" alt="" aria-hidden="true">
+      </div>
+      <div class="site-header__text">
+        <p class="eyebrow">Local image converter</p>
+        <h1 id="site-title">Texture Package Creator</h1>
+        <p class="subtitle">Convert uploaded images into individual texture packages locally in your browser.</p>
+      </div>
+
+      <a class="back-link" href="index.html">Back to Home</a>
+
+      <label class="upload-button" for="image-input">
+        <span class="upload-button__label">Upload images</span>
+        <span class="upload-button__hint">PNG, JPG, WEBP, BMP</span>
+      </label>
+      <input id="image-input" class="visually-hidden" type="file" accept="image/*" multiple>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <section class="workspace-panel" aria-labelledby="workspace-title">
+        <div class="workspace-panel__header">
+          <div>
+            <h2 id="workspace-title">Uploaded Images</h2>
+            <p>Each uploaded image becomes its own PNG, TXT, and ZIP package.</p>
+          </div>
+          <div class="workspace-panel__status" id="status" role="status" aria-live="polite">
+            No images uploaded yet.
+          </div>
+        </div>
+
+        <div class="texture-list-shell">
+          <p class="empty-state" id="empty-state">Upload one or more images to begin.</p>
+          <div class="texture-list" id="texture-list" role="list" aria-label="Uploaded images"></div>
+        </div>
+      </section>
+
+      <section class="action-bar" aria-label="Export actions">
+        <button id="clear-all" class="action-button action-button--ghost" type="button" disabled>
+          Clear All
+        </button>
+        <button id="download-all" class="action-button action-button--primary" type="button" disabled>
+          Download
+        </button>
+        <button id="continue-pack" class="action-button" type="button" disabled>
+          Continue to make texture pack
+        </button>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="editor-dialog" class="editor-dialog" aria-labelledby="editor-title" aria-describedby="editor-description">
+    <div class="editor-dialog__surface">
+      <div class="editor-dialog__header">
+        <div>
+          <h2 id="editor-title">Custom TXT</h2>
+          <p id="editor-description">Edit the generated `.txt` content for this image.</p>
+        </div>
+        <button class="icon-button" id="editor-close" type="button" aria-label="Close editor">&times;</button>
+      </div>
+
+      <div class="editor-dialog__warning" id="editor-warning" hidden></div>
+
+      <label class="editor-field" for="editor-textarea">
+        <span class="editor-field__label">TXT content</span>
+        <textarea id="editor-textarea" spellcheck="false"></textarea>
+      </label>
+
+      <div class="editor-dialog__actions">
+        <button id="editor-restore" class="action-button action-button--ghost" type="button">
+          Restore generated template
+        </button>
+        <div class="editor-dialog__actions-right">
+          <button id="editor-cancel" class="action-button action-button--ghost" type="button">
+            Cancel
+          </button>
+          <button id="editor-save" class="action-button action-button--primary" type="button">
+            Save custom TXT
+          </button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>All processing happens locally in your browser.</p>
+    <p>&copy; VTserverz. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
